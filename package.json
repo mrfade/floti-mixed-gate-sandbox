@@ -1,0 +1,8 @@
+{
+  "name": "floti-mixed-gate-sandbox",
+  "private": true,
+  "scripts": {
+    "lint": "node lint.js",
+    "test": "node test.js"
+  }
+}
